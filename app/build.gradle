@@ -1,29 +1,25 @@
 plugins {
     id 'com.android.application'
-    id 'org.jetbrains.kotlin.android'
 }
 
 android {
-    namespace 'com.example.issuetracker_262588970'
-    compileSdk 33
+    namespace = 'com.example.issuetracker_262588970'
+    compileSdk 37
 
     defaultConfig {
         applicationId "com.example.issuetracker_262588970"
         minSdk 24
-        targetSdk 33
+        targetSdk 37
         versionCode 1
         versionName "1.0"
     }
     lint {
-        error "PrivateResource"
-        disable "UnusedResources"
+        error("PrivateResource")
+        disable("UnusedResources")
     }
     compileOptions {
-        sourceCompatibility JavaVersion.VERSION_1_8
-        targetCompatibility JavaVersion.VERSION_1_8
-    }
-    kotlinOptions {
-        jvmTarget = '1.8'
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
     }
 }
 
